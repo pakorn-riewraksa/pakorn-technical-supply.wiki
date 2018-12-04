@@ -1,6 +1,6 @@
 # Welcome to the pakorn-technical-supply wiki!  
 
-# Homepage
+# [[Home]]  
 _including of_
 * Logo
 * Banner with contact information
