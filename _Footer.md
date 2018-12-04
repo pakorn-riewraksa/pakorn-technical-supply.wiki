@@ -1,4 +1,4 @@
-# HOMEPAGE
+# [[HOMEPAGE]]
 ## HEADER
 ![LOGO](https://lh3.googleusercontent.com/-Y9cK2qxtG-8/XAX5Fsb8tEI/AAAAAAAAFbQ/4HCoMPzvlUIWfM4LEnVk1HhUbr_A50C2gCHMYCw/s0/logo-2-192x159.png)  
 # ห้างหุ้นส่วนจำกัด ปกรณ์ เทคนิคอล ซัพพลาย
@@ -6,6 +6,8 @@
 โทร 053-351261 มือถือ 087-5500023 หรือ 080-4564649 โทรสาร 053-351262 เลขประจำตัวผู้เสียภาษี 0503558001741 
 
 ***
+
+### [[ABOUT US]] 
 ## MIDDLE SECTION OF THE BODY
 ![](<img src="https://lh3.googleusercontent.com/-qVxmDyu3rYs/XAX6okcnkkI/AAAAAAAAFbc/ARZvg62y-4YTkJrImP9LDqB5VjiRvHGPwCHMYCw/s0/ABOUT%2BPART%2B1%2BIMAGE%2B1.png">)
 * รับออกแบบ จำหน่ายและติดตั้ง ปั๊มสูบน้ำดับเพลิง ตามมาตรฐาน NFPA 
@@ -17,5 +19,16 @@
 | ------------- |:-------------:| -----:|
 | MENU 1 | ![](<img src="https://lh3.googleusercontent.com/-qVxmDyu3rYs/XAX6okcnkkI/AAAAAAAAFbc/ARZvg62y-4YTkJrImP9LDqB5VjiRvHGPwCHMYCw/s0/ABOUT%2BPART%2B1%2BIMAGE%2B1.png">) | รับออกแบบ จำหน่ายและติดตั้ง ปั๊มสูบน้ำดับเพลิง ตามมาตรฐาน NFPA, รับตรวจสอบ ทดสอบ ระบบปั๊มสูบน้ำดับเพลิง, บริการการบำรุงรักษาเชิงป้องกัน PM (Preventative Maintenance) รายครั้ง และรายปี, รับซ่อมและแก้ไข ระบบปั๊มสูบน้ำดับเพลิง ทุกยี่ห้อพร้อมอะไหล่   |
 | MENU 1 | centered | $12 |
-| MENU 1 | are neat | $1 |
+| MENU 1 | are neat | $1 |  
+
+
+### [[PRODUCTS & SERVICES ]]
+1. [[ตู้ดับเพลิง FIRE HOSE REEL CABINET ]]
+1. [[อุปกรณ์วาล์วในระบบดับเพลิง FIRE PROTECTION VALVES ]]
+1. [[อุปกรณ์วาล์วในระบบน้ำดี WATERWORKS VALVES]]
+1. [[อุปกรณ์สัญญาณแจ้งเตือนไฟไหม้ FIRE ALARM EQUIPMENTS  ]]
+..4. [[1. ตู้ควบคุมระบบสัญญาณเตือนไฟไหม้ FIRE ALARM CONTROL PANEL]]
+1. [[ถังดับเพลิง FIRE EXTINGUISHER ]]
+1. [[ปั๊มสูบน้ำดับเพลิง FIRE PUMPS ]]
+### [REFERENCE]]
 
